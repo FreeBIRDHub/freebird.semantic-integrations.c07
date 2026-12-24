@@ -1,0 +1,78 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_definition.csv",
+      "rows_written": 46,
+      "semantic_type": "mapping_definition",
+      "sha256": "3db0800617ad36c035d1f40ca550ca18e6a4ccce02bba29668eb1c5470ec8554",
+      "source_file": "artefacts/smcubes_artefacts/mapping_definition.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv",
+      "rows_written": 92,
+      "semantic_type": "mapping_to_cube",
+      "sha256": "a4097c347437c3ba02fce3fa86331a96e467a04638c94c3605d0d0fd2bd6b8e9",
+      "source_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping.csv",
+      "rows_written": 35,
+      "semantic_type": "member_mapping",
+      "sha256": "d372b640a8b59256fc8841fc13442dd925c5c47ca5093d94a47e410237325557",
+      "source_file": "artefacts/smcubes_artefacts/member_mapping.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping_item.csv",
+      "rows_written": 176,
+      "semantic_type": "member_mapping_item",
+      "sha256": "6314b29c22e96e266bc3668de4142924257198500a9460a4ed604d4eb8107243",
+      "source_file": "artefacts/smcubes_artefacts/member_mapping_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping.csv",
+      "rows_written": 46,
+      "semantic_type": "variable_mapping",
+      "sha256": "5a004e9e5ebe79798569742150b2a546dd35bd210ef9ad98403911783c55d520",
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv",
+      "rows_written": 92,
+      "semantic_type": "variable_mapping_item",
+      "sha256": "0b8c1b8915dd4508727838ab63344b556d1e815ba12264fd6b2abefc984ad86a",
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definitions.c07",
+      "freebird.reference-definitions.shared",
+      "freebird.non-reference-definitions.finrep"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.c07": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "description": "C 07.00.a EBA-to-reference variable and member mappings.",
+  "module_id": "freebird.semantic-integrations.c07",
+  "module_type": "semantic_integrations",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.c07"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
